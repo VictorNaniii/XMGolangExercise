@@ -1,0 +1,16 @@
+*.log
+.env
+.env.local
+.env.*.local
+.DS_Store
+*.swp
+*.swo
+*~
+.vscode/
+.idea/
+*.exe
+*.test
+*.out
+bin/
+dist/
+vendor/
